@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<!-- Define que o documento é do tipo HTML5 -->
+
+<html lang="pt-br">
+<!-- Início do documento HTML, indicando que o idioma é português do Brasil -->
+
+<head>
+    <!-- Cabeçalho da página, onde ficam as configurações e links externos -->
+    
+    <meta charset="UTF-8">
+    <!-- Define a codificação dos caracteres como UTF-8 (suporta acentuação e caracteres especiais) -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Deixa a página responsiva, ou seja, ajusta para celular, tablet e PC -->
+    
+    <title>GEEAD - Técnico em Desenvolvimento de Sistemas</title>
+    <!-- Título que aparece na aba do navegador -->
+
+    <!-- Linkando folhas de estilo externas (CSS) -->
+    <link rel="stylesheet" href="../DeyseBMSoares_15_DSI/estilo.css">
+    <!-- Arquivo de estilo personalizado que criei para resetar as configurações, disponivel na agenda13 de ds -->
+
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <!-- Biblioteca de estilos prontos da W3Schools (w3.css) -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Biblioteca de ícones Font Awesome -->
+
+    <!-- Estilos internos (CSS dentro do próprio HTML) -->
+    <style>
+        /* Aqui configurou o estilo da barra lateral */
+        .w3-sidebar {
+            width: 120px; /* Define a largura da barra lateral como 120 pixels */
+            background: #222; /* Cor de fundo preta (#222 é um tom de preto) */
+        }
+
+        /* Configura a fonte de todo o texto */
+        body, h1, h2, h3, h4, h5, h6 {
+            font-family: "Montserrat", sans-serif;
+            /* Usa a fonte Montserrat. Caso não carregue, usa uma fonte sem serifa padrão */
+        }
+
+        /* Espaçamento nas imagens dentro das linhas */
+        .w3-row-padding img {
+            margin-bottom: 12px; /* Espaço de 12 pixels na parte de baixo das imagens */
+        }
+
+        /* Configura o conteúdo principal para não ficar em cima da barra lateral */
+        #main {
+            margin-left: 120px; /* Dá um espaço da esquerda igual ao tamanho da barra lateral */
+        }
+    </style> <!--Fechamento da tag style (CSS interno)-->
+</head>
+
+<body class="w3-black">
+<!-- Começa o corpo do site, com fundo preto (classe w3-black) -->
+
+    <!-- Barra lateral (menu) -->
+    <nav class="w3-sidebar w3-bar-block w3-center">
+        <!-- Tag <nav> define uma navegação. Aqui é a barra lateral -->
+        <!-- w3-sidebar Cria uma barra lateral (sidebar) fixa à esquerda ou direita da tela. Usada para navegação, como menus ou atalhos. É uma div com estilo próprio de posicionamento.-->
+        <!--w3-bar-block Transforma o conteúdo da sidebar em blocos verticais, como uma pilha de botões ou links. Funciona bem com -->
+        <!--Centraliza horizontalmente o conteúdo dentro da sidebar (texto, imagens, ícones, etc.).-->
+
+        <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <!-- a herf = Link que leva para a seção Home -->
+            <!--w3-bar-item = Define que o elemento é um item dentro de um menu/barra (sidebar, navbar). Estiliza para parecer um botão ou link em bloco.-->
+            <!--w3-bbutton = Aplica o estilo de botão, com aparência clicável e interação visual.-->
+            <!--w3-padding large = Aplica um padding maior, deixando o botão mais espaçado e confortável para clicar.-->
+            <!--w3-hover-black = Quando o mouse passa sobre o botão, o fundo muda para preto (efeito hover).-->
+            <!-- w3- hover-text-cyan = Quando o mouse passa sobre o botão, a cor do texto muda para ciano (efeito hover). -->
+             <!--w3-text-white = A cor do texto do botão é branca normalmente (antes do hover).-->
+            <i class="fa fa-home w3-xxlarge"></i> <!-- Ícone de casa -->
+            <!-- i= Tag HTML tradicionalmente usada para ícones ou texto em itálico. Aqui é usada para ícone.-->
+             <!--fa fa-home w3-xxlarge = Aplica classes para exibir um ícone (casa) e definir seu tamanho (xxlarge).-->
+            <p>HOME</p> <!-- Texto do botão -->
+        </a>
+        <!-- Cada <a> é um botão do menu que leva para uma parte da página -->
+        
+        <a href="#sobre" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-user w3-xxlarge"></i> <!-- Ícone de usuário -->
+            <p>SOBRE</p>
+        </a>
+
+        <a href="#gradeC" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-columns w3-xxlarge"></i> <!-- Ícone de colunas -->
+            <p>Grade Curricular</p>
+        </a>
+
+        <a href="#docente" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-address-card w3-xxlarge"></i> <!-- Ícone de cartão de endereço -->
+            <p>Corpo Docente</p>
+        </a>
+
+        <a href="#mercado" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-handshake-o w3-xxlarge"></i> <!-- Ícone de aperto de mãos -->
+            <p>Mercado de Trabalho</p> <!--Inserir parágrafo-->
+        </a>
+
+        <a href="#tecnologias" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-connectdevelop w3-xxlarge"></i> <!-- Ícone de tecnologia -->
+            <p>Tecnologias</p>
+        </a>
+         <a href="#contato" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-hover-text-cyan w3-text-white">
+            <i class="fa fa-envelope w3-xxlarge"></i> <!--Ícone de contato-->
+            <p>CONTATO</p>
+        </a>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <div class="w3-padding-large" id="main">
+        <!-- <div> serve para agrupar e organizar o conteúdo. Aqui, agrupa tudo que é o conteúdo principal -->
+        <!-- id="main" serve para estilizar e também para configurar o deslocamento da barra lateral -->
+
+        <!-- Cabeçalho da página -->
+        <header class="w3-container w3-padding-32 w3-center" id="home">
+            <!-- header = cabeçalho -->
+            <!-- class="w3-center" centraliza -->
+            <!-- class="w3-padding-32" aplica espaçamento-->
+            <!--id= associa o icone da barra lateral casa ao home, quando clicar-->
+            
+            <h1> <!--h1 = Tag de título principal da página, usada para destacar o conteúdo mais importante. Aqui serve como contêiner para a imagem (logo).-->
+                <img src="Imagens/logoCab.png" alt="Logo CPS GEEAD SP" class="w3-image" width="50%">
+                <!-- Exibe a imagem da logo. width="50%" faz ela ocupar metade da largura da tela. alt= Texto alternativo que descreve a imagem, importante para acessibilidade e SEO.-->
+            </h1> <!-- fim do h1-->
+            
+            <br> <!-- Pula uma linha -->
+
+            <h1>
+                <img src="Imagens/logoDS.png" alt="Desenvolvimento de Sistemas" class="w3-image" width="90%">
+                <!-- Segunda imagem, mais larga (90%) -->
+            </h1>
+        </header> <!--fim do header-->
+
+        <!-- Seção Sobre o Curso -->
+        <div class="w3-content w3-padding-64" id="sobre">
+            <!-- <div> organiza a seção -->
+            <!-- class="w3-content" define largura máxima centralizada -->
+            <!-- class="w3-padding-64" aplica espaçamento interno -->
+            <!-- id="sobre" permite navegação por link -->
+
+            <h2 class="w3-text-cyan">Sobre o Curso</h2>
+            <!-- <h2> cria um subtítulo -->
+            <!-- class="w3-text-cyan" deixa o texto azul ciano -->
+
+            <hr style="width:200px" class="w3-opacity">
+            <!-- <hr> desenha uma linha horizontal -->
+            <!-- style="width:200px" deixa ela com 200 pixels de largura -->
+            <!-- class="w3-opacity" deixa a linha meio transparente -->
+
+            <ul class="w3-ul w3-hoverable w3-center w3-white">
+                <!-- ul = Lista não ordenada -->
+                <!-- class="w3-hoverable" faz os itens mudarem de cor ao passar o mouse -->
+                <!-- class="w3-center" centraliza -->
+                <!-- class="w3-white" fundo branco -->
+
+                <li class="w3-cyan w3-xlarge w3-padding-32">
+                    <!-- il = Item da lista com fundo azul ciano (w3-cyan) e epcamento de 32 pixels (padding-32)-->
+                    O curso tem como objetivo capacitar o aluno para:
+                </li> <!-- fim do comando da lista-->
+
+                <!-- Itens de conteúdo -->
+                <li class="w3-padding-16">Desenvolver e operar sistemas, aplicações e interfaces gráficas</li>
+                <!-- Class= define a classes de estilo
+                 w3-padding-16,	aplica um estilo CSS da biblioteca W3.CSS, especificamente um espaçamento interno (padding) de 16 pixels em todos os lados do item.-->
+                <li class="w3-padding-16">Montar e realizar manutenção em estruturas de banco de dados</li>
+                <li class="w3-padding-16">Codificar programas e projetar, implantar e customizar sistemas de aplicações</li>
+                <li class="w3-padding-16">Selecionar programas de aplicação e sistemas operacionais a partir da avaliação das necessidades do usuário</li>
+                <li class="w3-padding-16">Agir de forma a minimizar os riscos inerentes à segurança de informações</li>
+                <li class="w3-padding-16">Identificar oportunidades e tendências no mundo digital</li>
+            </ul> <!--Fim da lista não ordenada-->
+
+            <!-- Informações adicionais em 3 colunas -->
+            <div class="w3-row w3-padding-16 w3-section w3-light-grey w3-center">
+                <!-- div = cria o container,
+                 Class= Define as classes de estilo.
+                w3-row = Cria uma linha de layout responsivo, permitindo o uso de colunas dentro dela. Muito usado com w3-col para dividir espaço. -->
+                
+
+                <div class="w3-third w3-section">
+                    <!-- w3-third= Define que esse <div> ocupará 1/3 da largura do contêiner pai. Usado para criar layouts de colunas.-->
+                    <!--ww3-section = Adiciona uma margem vertical (espaço acima e abaixo) para separar visualmente essa seção de outras partes da página.-->
+                    <span class="w3-xlarge">1200+ horas</span>
+                    <!--span = Elemento inline genérico, usado para aplicar estilo em uma parte do texto sem quebrar linha.-->
+                    <!--w3-xlarge = e aumenta o tamanho da fonte para um tamanho extra grande. -->
+                    <br> Aulas <!-- break line = quebra de linha-->
+                </div>
+
+                <div class="w3-third w3-section">
+                    <span class="w3-xlarge">1000+ horas</span>
+                    <br> Aulas Práticas
+                </div>
+
+                <div class="w3-third w3-section">
+                    <span class="w3-xlarge">Certificado</span>
+                    <br> Reconhecido pelo MEC
+                </div>
+            </div>
+        </div>
+
+        <!-- Outras seções seguem a mesma lógica:
+             - <div> para agrupar
+             - <h2> para título da seção
+             - <hr> para linha divisória
+             - <ul> ou <p> para o conteúdo textual
+             - imagens ou listas para organizar melhor -->
+
+        <!-- Seções: Grade Curricular, Corpo Docente, Mercado de Trabalho e Tecnologias estão estruturadas assim também -->
+    </div>
+    <!-- Início da seção do corpo docente -->
+<div class="w3-content w3-padding-64" id="docente"> <!-- Container centralizado com padding vertical e ID "docente" para referência -->
+    
+    <h2 class="w3-text-cyan">Corpo Docente</h2> <!-- Título principal da seção com texto na cor ciano -->
+    <hr style="width:200px" class="w3-opacity"> <!-- Linha horizontal com largura fixa e opacidade reduzida -->
+
+    <div class="w3-row-padding w3-margin-top"> <!-- Linha de layout com espaçamento entre colunas e margem no topo -->
+
+        <div class="w3-content w3-display-container w3-center"> <!-- Container central com suporte a exibição tipo slideshow e alinhamento central -->
+
+            <div class="mySlides w3-row w3-padding w3-margin-bottom"> <!-- Slide individual, com layout em linha e espaçamentos -->
+                
+                <div class="w3-third w3-container w3-left"> <!-- Coluna com 1/3 da largura, container com alinhamento à esquerda -->
+                    <img src="../DeyseBMSoares_15_DSI/Imagens/carlos.avif" 
+                         style="width: 75%" 
+                         class="w3-image w3-round w3-hover-opacity-off w3-left-align" 
+                         alt="Professor 1"> <!-- Imagem do professor com 75% da largura, cantos arredondados, sem efeito de opacidade ao passar o mouse -->
+                </div>
+
+                <div class="w3-third w3-container"> <!-- Segunda coluna (1/3 da linha) com conteúdo textual -->
+                    <h3 class="w3-text-cyan">Prof. Carlos Almeida</h3> <!-- Nome do professor com texto ciano -->
+                    <p class="w3-text-grey"> <!-- Parágrafo com descrição profissional em texto cinza -->
+                        Mestre em Engenharia de Software pela USP. Atua há mais de 10 anos no desenvolvimento de sistemas web
+                        e mobile. Tem ampla experiência em bancos de dados e segurança da informação.
+                    </p> <!-- fim do paragrafo-->
+                </div> <!--fim da div-->
+
+            </div> <!-- Fim de um slide individual -->
+
+            <!-- Botões de navegação (setas) -->
+            <button class="w3-button w3-cyan w3-display-left" onclick="plusDivs(-1)">&#10094;</button> 
+            <!-- Botão com seta para a esquerda; ao clicar, chama a função que mostra o slide anterior -->
+            <!-- button = Cria um botão clicável no HTML.-->
+            <!--class="w3-button w3-cyan w3-display-left" = Aplica classes do W3.CSS para estilo e posicionamento do botão.-->
+            <!--onclick="plusDivs(-1)= Evento JavaScript que chama a função plusDivs passando -1 quando o botão é clicado (para navegar para o slide anterior)-->
+            <!--&#10094 = Código HTML para um caractere especial — neste caso, uma seta para a esquerda (“‹”)-->
+            <button class="w3-button w3-cyan w3-display-right" onclick="plusDivs(1)">&#10095;</button> 
+            <!-- Botão com seta para a direita; ao clicar, chama a função que mostra o próximo slide -->
+
+        </div> <!-- Fim do container de slides -->
+
+        <!-- Script JavaScript para controle do slideshow -->
+        <script>
+            var slideIndex = 1; // Define o índice inicial do slide como 1
+            // var é uma palavra-chave que declara uma variável em JavaScript.
+            // slideIndex é o nome da variável.
+            // = 1 significa que essa variável está sendo inicializada com o valor 1
+            showDivs(slideIndex); // Exibe o slide correspondente ao índice atual ao carregar a página
+            // showDivs é o nome de uma função (uma rotina de código)
+            // (slideIndex) significa que estamos chamando essa função e passando o valor da variável slideIndex como argumento.
+
+            function plusDivs(n) {
+                showDivs(slideIndex += n); 
+                // Altera o índice do slide com base no valor recebido (+1 ou -1). A variável slideIndex é incrementada (ou decrementada) pelo valor de n.
+                // function plusDivs(n) { ... } define uma função chamada plusDivs que recebe um parâmetro n. A função showDivs é chamada, passando o novo valor atualizado de slideIndex.
+                // Dentro da função, está a linha: showDivs(slideIndex += n);
+
+
+            }
+
+            function showDivs(n) { // Declara a função chamada showDivs que recebe um parâmetro n (número do slide que queremos mostrar). 
+            // em outras palavras: Execute essa função e mexa ou use esse dado (elemento) dentro dela".
+                var i; // Declara a variável i, que será usada para fazer loops (contagem).
+                var x = document.getElementsByClassName("mySlides");  // Pega todos os elementos com a classe "mySlides"
+
+                if (n > x.length) { slideIndex = 1; } 
+                // Se o índice passar do último slide, volta para o primeiro
+
+                if (n < 1) { slideIndex = x.length; } 
+                // Se o índice for menor que 1, vai para o último slide
+
+                for (i = 0; i < x.length; i++) { // Inicia um loop que começa com i = 0 e continua enquanto i for menor que o número de elementos em x (x.length). A cada repetição, i aumenta 1 (i++).
+                    x[i].style.display = "none"; // Para cada elemento x[i] (ou seja, cada slide da coleção), define o estilo CSS display como "none", que esconde o elemento da página.
+                    // Oculta todos os slides. serve para não mostrar o slide se não for "sua vez de ser mostrado"
+                }
+
+                x[slideIndex - 1].style.display = "block"; //x é a lista de elementos com a classe "mySlides". 
+                // slideIndex é a posição atual do slide (começando em 1). é um indice
+                //x[slideIndex - 1] acessa o slide correto, pois os índices em JavaScript começam em 0, então subtraímos 1.
+                //.style.display = "block" faz com que esse slide fique visível na tela.
+            }
+        </script> <!-- Fim do script -->
+
+    </div> <!-- Fim da linha com slides -->
+
+</div> <!-- Fim da seção "docente" -->
+
+    
+<div class="w3-padding-64 w3-content" id="tecnologias"> <!-- Seção com padding vertical e conteúdo centralizado, identificada com o ID "tecnologias" -->
+
+    <h2 class="w3-text-cyan">Tecnologias</h2> <!-- Título da seção com cor ciano -->
+    <hr style="width:200px" class="w3-opacity"> <!-- Linha horizontal com largura fixa e opacidade reduzida -->
+
+    <div class="w3-row w3-row-padding"> <!-- Linha de layout com padding entre colunas -->
+        
+        <div class="w3-half"> <!-- Primeira metade da linha (50% da largura) -->
+            <img src="../DeyseBMSoares_15_DSI/Imagens/html5.png" 
+                 style="width:50%" 
+                 class="w3-opacity w3-hoveropacity-off"> <!-- Imagem do logo HTML5 com opacidade inicial e sem efeito de hover -->
+            
+            <img src="../DeyseBMSoares_15_DSI/Imagens/css3.png" 
+                 style="width:50%" 
+                 class="w3-opacity w3-hoveropacity-off"> <!-- Imagem do logo CSS3 -->
+            
+            <img src="../DeyseBMSoares_15_DSI/Imagens/php.png" 
+                 style="width:50%" 
+                 class="w3-opacity w3-hoveropacity-off"> <!-- Imagem do logo PHP -->
+        </div>
+
+        <div class="w3-half"> <!-- Segunda metade da linha (também 50%) -->
+            <img src="../DeyseBMSoares_15_DSI/Imagens/Csharp.png" 
+                 style="width:50%" 
+                 class="w3-opacity w3-hoveropacity-off"> <!-- Imagem do logo C# -->
+            
+            <img src="../DeyseBMSoares_15_DSI/Imagens/sql.png" 
+                 style="width:50%" 
+                 class="w3-opacity w3-hoveropacity-off"> <!-- Imagem do logo SQL -->
+            
+            <img src="../DeyseBMSoares_15_DSI/Imagens/Java.png" 
+                 style="width:50%" 
+                 class="w3-opacity w3-hoveropacity-off"> <!-- Imagem do logo Java -->
+        </div>
+
+    </div> <!-- Fim da linha com as tecnologias -->
+
+    <!-- Início da seção de contato -->
+    <div class="w3-padding-128 w3-content w3-text-grey" id="contato"> <!-- Seção de contato com bastante padding, centralizada e com texto cinza -->
+
+        <h2 class="w3-text-cyan">Contato</h2> <!-- Título da seção com cor ciano -->
+        <hr style="width:200px" class="w3-opacity"> <!-- Linha horizontal com opacidade reduzida -->
+
+        <div class="w3-section"> <!-- Bloco de informações de contato -->
+            <p>
+                <i class="fa fa-map-marker fa-fw w3-text-white w3-xxlarge w3-marginright"></i> 
+                São Paulo, Brasil <!-- Ícone de localização seguido do endereço -->
+            </p>
+            <p>
+                <i class="fa fa-phone fa-fw w3-text-white w3-xxlarge w3-marginright"></i> 
+                Telefone: 11 3333-3333 <!-- Ícone de telefone seguido do número -->
+            </p>
+            <p>
+                <i class="fa fa-envelope fa-fw w3-text-white w3-xxlarge w3-marginright"></i> 
+                Email: ds@cps.sp.gov.br <!-- Ícone de e-mail seguido do endereço -->
+            </p>
+        </div>
+
+        <p>Entre em contato:</p> <!-- Texto informativo antes do formulário -->
+
+        <form> <!-- Início do formulário de contato (sem action ou método definido) -->
+
+            <p> <!--Inicio do paragrafo para infromações de contato-->
+                <input class="w3-input w3-padding-16" type="text" placeholder="Nome" required name="Nome">
+                <!-- Campo de texto para o nome, com padding e obrigatório -->
+                <!-- <input>: elemento HTML para criar um campo onde o usuário pode digitar algo (um campo de formulário, como no java, vai guardar a infromação).-->
+                <!--w3-input: estilo padrão para inputs (campo de texto).
+                w3-padding-16: adiciona espaçamento interno (padding) de 16 pixels para deixar o campo maior e mais confortável para digitar.-->
+                <!--type="text": define que o campo é do tipo texto, ou seja, aceita qualquer caractere digitado.-->
+                <!--placeholder="Nome": texto cinza que aparece dentro do campo quando ele está vazio, orientando o usuário sobre o que deve ser preenchido (neste caso, o nome).-->
+                <!--required: indica que esse campo é obrigatório — o formulário não pode ser enviado sem que ele seja preenchido.-->
+                <!--name="Nome": nome do campo que será usado quando o formulário for enviado (por exemplo, para identificar o valor digitado em servidores ou scripts).-->
+            </p>
+
+            <p>
+                <input class="w3-input w3-padding-16" type="text" placeholder="Email" required name="Email">
+                <!-- Campo de texto para o e-mail, com padding e obrigatório -->
+            </p>
+
+            <p>
+                <input class="w3-input w3-padding-16" type="text" placeholder="Assunto" required name="Assunto">
+                <!-- Campo de texto para o assunto, com padding e obrigatório -->
+            </p>
+
+            <p>
+                <input class="w3-input w3-padding-16" placeholder="Menssagem" required name="Mensagem">
+                <!-- Campo de texto para a mensagem, com padding e obrigatório (obs: type="text" pode ser adicionado para compatibilidade) -->
+            </p>
+
+            <p>
+                <button class="w3-button w3-light-grey w3-padding-large" type="submit">
+                    <i class="fa fa-paper-plane"></i> Enviar mensagem
+                </button> <!-- Botão de envio com ícone de avião de papel e estilo claro -->
+            </p>
+
+        </form> <!-- Fim do formulário -->
+
+    </div> <!-- Fim da seção de contato -->
+
+</div> <!-- Fim da seção "tecnologias" -->
+
+</body>
+</html> <!-- Fim do corpo e do documento HTML -->
+
